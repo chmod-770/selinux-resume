@@ -56,7 +56,7 @@ $ sestatus
 caso queira voltar de um modo disable para enforcing, tem q refazer tds as labels (para nao dar zika).
 Para isso basta:
 ```sh
-# echo "-F" > /.autorelable
+# echo "-F" > /.autorelabel
 # reboot
 ```
 assim o sistema executara o relable de tds os arquivos apos o reboot.
